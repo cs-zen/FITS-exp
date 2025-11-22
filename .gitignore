@@ -1,0 +1,27 @@
+
+# 虚拟环境
+.venv/
+env/
+venv/
+
+# 数据、日志、模型输出
+datasets/
+data/
+logs/
+checkpoints/
+results/
+test_results/
+*.pt
+*.pth
+*.npy
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# Jupyter 输出
+.ipynb_checkpoints/
+
+# 其它临时文件
+*.log
+.DS_Store
